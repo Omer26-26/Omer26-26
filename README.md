@@ -11,6 +11,7 @@ Computer Engineering student building full-stack web applications, automation to
 - Automation tools, API integrations, and notification systems
 - Computer vision and image processing applications with Python and NumPy
 - Responsive, accessible, and performance-focused user interfaces
+- Educational desktop apps and computer science examples in C#
 
 ## Core Stack
 
@@ -31,6 +32,14 @@ Computer Engineering student building full-stack web applications, automation to
 | [Mini Landing + Component Library](https://github.com/Omer26-26/enoca) | Accessible landing page and reusable UI component library. | React 19, TypeScript, Vite, SCSS |
 | [TuringLab](https://github.com/Omer26-26/turinglab-omer-atci) | Simulates deterministic, multi-tape, and nondeterministic Turing machines. | Python, YAML, pytest |
 | [Image Processing App](https://github.com/Omer26-26/goruntu_son) | Implements image processing operations with manual NumPy-based algorithms. | Python, NumPy, CustomTkinter |
+| [GitHub Profile Explorer](https://github.com/Omer26-26/github-profile-explorer) | Searches public profiles and highlights repositories. | React, TypeScript, Vite |
+| [Design Patterns in C#](https://github.com/Omer26-26/design-patterns-csharp) | Runs examples of all 23 Gang of Four patterns. | C#, .NET 9 |
+
+## Course Projects
+
+- [Cryptography Learning Tool](https://github.com/Omer26-26/cryptography-learning-tool) — classical cipher playground and a toy RSA demo in Windows Forms.
+- [Math Quiz Game](https://github.com/Omer26-26/math-quiz-game) — five-level arithmetic quiz with scoring and saved progress.
+- [Memory Match Game](https://github.com/Omer26-26/memory-match-game) — two-player matching game with generated card art.
 
 ## Contact
 
